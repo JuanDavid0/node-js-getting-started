@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <%- include ("../partials/header.ejs") %>
+</head>
+
+<body>
+
+  <%- include ("../partials/nav.ejs") %>
+
+    <!-- Dashboard Header -->
+    <div class="dashboard-header">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-8">
+            <div class="header-content">
+              <div class="app-logo">
+                <img src="/node.svg" alt="Node.js">
+              </div>
+              <div class="header-text">
+                <h1>Node.js Dashboard</h1>
+                <p class="subtitle">Welcome to your application control center</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="status-indicator">
+              <div class="status-badge online">
+                <span class="status-dot"></span>
+                Application Online
+              </div>
+              <div class="uptime">
+                <small>Uptime: 99.9%</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dashboard Stats Cards -->
+    <div class="dashboard-stats">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3 col-sm-6">
+            <div class="stat-card">
+              <div class="stat-icon deployments">
+                <i class="glyphicon glyphicon-upload"></i>
+              </div>
+              <div class="stat-content">
+                <h3>24</h3>
+                <p>Deployments</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6">
+            <div class="stat-card">
+              <div class="stat-icon users">
+                <i class="glyphicon glyphicon-user"></i>
+              </div>
+              <div class="stat-content">
+                <h3>1.2k</h3>
+                <p>Active Users</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6">
+            <div class="stat-card">
+              <div class="stat-icon performance">
+                <i class="glyphicon glyphicon-dashboard"></i>
+              </div>
+              <div class="stat-content">
+                <h3>98ms</h3>
+                <p>Avg Response</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6">
+            <div class="stat-card">
+              <div class="stat-icon errors">
+                <i class="glyphicon glyphicon-exclamation-sign"></i>
+              </div>
+              <div class="stat-content">
+                <h3>0.1%</h3>
+                <p>Error Rate</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Dashboard Main Content -->
+    <div class="dashboard-content">
+      <div class="container">
+
+        <!-- Quick Actions Section -->
+        <div class="section-header">
+          <h2>Quick Actions</h2>
+          <p>Manage your application with these tools</p>
+        </div>
+
+        <div class="row action-cards">
+          <div class="col-md-4">
+            <div class="action-card">
+              <div class="card-header">
+                <div class="card-icon deploy">
+                  <i class="glyphicon glyphicon-cloud-upload"></i>
+                </div>
+                <h3>Deploy</h3>
+              </div>
+              <div class="card-body">
+                <p>Deploy your latest changes to production with one click</p>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 85%"></div>
+                </div>
+                <small class="progress-text">Last deployment: 2 hours ago</small>
+              </div>
+              <div class="card-footer">
+                <a href="https://github.com/heroku/nodejs-getting-started" class="btn btn-primary">
+                  <span class="glyphicon glyphicon-download"></span> View Source
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="action-card">
+              <div class="card-header">
+                <div class="card-icon monitor">
+                  <i class="glyphicon glyphicon-eye-open"></i>
+                </div>
+                <h3>Monitor</h3>
+              </div>
+              <div class="card-body">
+                <p>Real-time monitoring and performance analytics</p>
+                <div class="metric-row">
+                  <span class="metric-label">CPU Usage</span>
+                  <span class="metric-value">45%</span>
+                </div>
+                <div class="metric-row">
+                  <span class="metric-label">Memory</span>
+                  <span class="metric-value">62%</span>
+                </div>
+              </div>
+              <div class="card-footer">
+                <a href="/db" class="btn btn-success">
+                  <span class="glyphicon glyphicon-stats"></span> View Analytics
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="action-card">
+              <div class="card-header">
+                <div class="card-icon docs">
+                  <i class="glyphicon glyphicon-book"></i>
+                </div>
+                <h3>Documentation</h3>
+              </div>
+              <div class="card-body">
+                <p>Learn how to build and deploy Node.js applications</p>
+                <ul class="feature-list">
+                  <li><i class="glyphicon glyphicon-ok"></i> Getting Started Guide</li>
+                  <li><i class="glyphicon glyphicon-ok"></i> Best Practices</li>
+                  <li><i class="glyphicon glyphicon-ok"></i> API Reference</li>
+                </ul>
+              </div>
+              <div class="card-footer">
+                <a href="https://devcenter.heroku.com/articles/getting-started-with-nodejs" class="btn btn-info">
+                  <span class="glyphicon glyphicon-education"></span> Learn More
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent Activity Section -->
+        <div class="section-header" style="margin-top: 40px;">
+          <h2>Recent Activity</h2>
+          <p>Latest updates and system events</p>
+        </div>
+
+        <div class="row">
+          <div class="col-md-8">
+            <div class="activity-card">
+              <div class="activity-item">
+                <div class="activity-icon success">
+                  <i class="glyphicon glyphicon-ok"></i>
+                </div>
+                <div class="activity-content">
+                  <h4>Deployment Successful</h4>
+                  <p>Application deployed to production environment</p>
+                  <small class="activity-time">2 hours ago</small>
+                </div>
+              </div>
+
+              <div class="activity-item">
+                <div class="activity-icon info">
+                  <i class="glyphicon glyphicon-info-sign"></i>
+                </div>
+                <div class="activity-content">
+                  <h4>Performance Optimization</h4>
+                  <p>Response time improved by 15%</p>
+                  <small class="activity-time">1 day ago</small>
+                </div>
+              </div>
+
+              <div class="activity-item">
+                <div class="activity-icon warning">
+                  <i class="glyphicon glyphicon-flash"></i>
+                </div>
+                <div class="activity-content">
+                  <h4>Security Update</h4>
+                  <p>Dependencies updated to latest versions</p>
+                  <small class="activity-time">3 days ago</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="info-panel">
+              <h3><span class="glyphicon glyphicon-cog"></span> System Info</h3>
+              <div class="info-item">
+                <strong>Platform:</strong> Heroku
+              </div>
+              <div class="info-item">
+                <strong>Runtime:</strong> Node.js 18.x
+              </div>
+              <div class="info-item">
+                <strong>Region:</strong> US East
+              </div>
+              <div class="info-item">
+                <strong>Environment:</strong> Production
+              </div>
+
+              <div class="alert alert-success" role="alert" style="margin-top: 20px;">
+                <span class="glyphicon glyphicon-ok-sign"></span>
+                All systems operational
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+</body>
+</html>
